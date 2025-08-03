@@ -1,0 +1,136 @@
+/* Estilos generales */
+body {
+   margin: 0;
+   padding: 0;
+   font-family: 'Segoe UI', sans-serif;
+   background: #0066cc; /* Azul corporativo */
+}
+
+/* Encabezado con logo */
+.header {
+   width: 100%;
+   height: 130px;
+   background: #fff;
+   display: flex;
+   align-items: center;
+   padding-left: 40px;
+   box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+}
+
+.header img {
+   height: 90px;
+}
+
+/* Login box */
+.login-box {
+   position: absolute;
+   top: 55%;
+   left: 50%;
+   transform: translate(-50%, -50%);
+   width: 400px;
+   padding: 40px;
+   background: rgba(255, 255, 255, 0.95);
+   box-shadow: 0 15px 25px rgba(229, 57, 53, 0.3);
+   border-radius: 18px;
+   border: 2px solid #ffeb3b;
+   box-sizing: border-box;
+}
+
+.login-box h1 {
+   margin: 0 0 38px;
+   padding: 0;
+   color: #e53935;
+   text-align: center;
+   letter-spacing: 1px;
+}
+
+/* Campos de usuario */
+.user-box {
+   position: relative;
+}
+
+.user-box input {
+   width: 100%;
+   padding: 10px 0;
+   font-size: 16px;
+   color: #222;
+   margin-bottom: 38px;
+   border: none;
+   border-bottom: 2px solid #0066cc;
+   background: transparent;
+   outline: none;
+   transition: border-color 0.3s;
+}
+
+.user-box input:focus {
+   border-bottom: 2px solid #ff9800;
+}
+
+.user-box label {
+   position: absolute;
+   top: 0;
+   left: 0;
+   padding: 10px 0;
+   font-size: 16px;
+   color: #222;
+   pointer-events: none;
+   transition: 0.5s;
+}
+
+.user-box input:focus ~ label,
+.user-box input:valid ~ label {
+   top: -20px;
+   font-size: 12px;
+   color: #e53935;
+}
+
+/* Botón personalizado */
+.btn-iniciar {
+   width: 100%;
+   padding: 12px;
+   background: #e53935;
+   color: white;
+   font-size: 16px;
+   font-weight: bold;
+   border: none;
+   border-radius: 8px;
+   cursor: pointer;
+   transition: background 0.3s ease, transform 0.2s;
+   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.btn-iniciar:hover {
+   background: #ff9800;
+   color: #222;
+   transform: scale(1.02);
+   box-shadow: 0 6px 18px rgba(255, 235, 59, 0.2);
+}
+
+/* Ver/Ocultar contraseña */
+.toggle-password {
+   position: absolute;
+   right: 10px;
+   top: 12px;
+   cursor: pointer;
+   font-size: 18px;
+   user-select: none;
+   color: #666;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+   .login-box {
+      width: 90%;
+      padding: 25px;
+   }
+
+   .header {
+      height: auto;
+      padding: 20px;
+      justify-content: center;
+   }
+
+   .header img {
+      height: 60px;
+   }
+}
